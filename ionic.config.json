@@ -1,0 +1,7 @@
+{
+  "name": "day1ngoding",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
